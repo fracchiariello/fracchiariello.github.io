@@ -16,7 +16,7 @@ authors:
 date: '2026-07-18'
 publishDate: '2026-12-12T11:35:37Z'
 publication_types:
-- book
+- proceedings
 publication: '*CEUR Workshop Proceedings*, Vol. 4229 (edited volume)'
 url_source: https://ceur-ws.org/Vol-4229/
 ---
