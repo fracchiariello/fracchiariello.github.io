@@ -48,7 +48,7 @@ image:
 # Optional filename of your slides within your event's folder or a URL.
 url_slides: Slides_SETTA26.pdf
 
-url_code: https://github.com/fracchiariello/setta26-ranking-explanations
+url_code:
 url_pdf:
 url_video:
 
