@@ -12,7 +12,7 @@ address:
   postcode:
   country:
 summary:
-abstract: ''
+abstract: 'Formal Explainable Artificial Intelligence (FXAI) is a growing research area dedicated to providing rigorous explanations for machine learning models. To date, FXAI approaches have predominantly focused on explaining machine learning classifiers. In this talk, after reviewing key concepts from FXAI for classifiers, we introduce formal definitions of explanations for ranking tasks. We then study their properties and examine how they can be computed. These contributions have potential applications across various domains, including decision support and recommender systems.'
 
 # Talk start and end times.
 #   End time can optionally be hidden by prefixing the line with `#`.
