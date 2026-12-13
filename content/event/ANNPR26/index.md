@@ -2,7 +2,7 @@
 # Documentation: https://hugoblox.com/docs/managing-content/
 
 title: "Formal Explanations: From Classification to Ranking (ANNPR)"
-event: ANNPR 2026 (Explainability Invited Talk)
+event: 12th IAPR TC3 Workshop on Artificial Neural Networks in Pattern Recognition (Explainability Invited Talk)
 event_url:
 location: Milan, Italy
 address:
