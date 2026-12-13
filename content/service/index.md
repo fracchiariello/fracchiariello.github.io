@@ -1,5 +1,9 @@
 # Community Service
 
+### 2027
+
+**Programme Committee:** AAAI · IJCAI · ICAPS
+
 ### 2026
 
 **Programme Committee:** AAAI · ICAPS · NEmo@NeurIPS · ANNPR\
