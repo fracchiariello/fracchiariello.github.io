@@ -2,7 +2,8 @@
 
 ### 2026
 
-**Programme Committee:** AAAI · ICAPS · NEmo@NeurIPS · ANNPR
+**Programme Committee:** AAAI · ICAPS · NEmo@NeurIPS · ANNPR\
+**Workshop Co-Organiser:** SKILLED-LLMs@FLoC
 
 ### 2025
 
