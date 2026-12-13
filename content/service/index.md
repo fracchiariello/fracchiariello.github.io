@@ -2,7 +2,7 @@
 
 ### 2026
 
-**Programme Committee:** AAAI · ICAPS
+**Programme Committee:** AAAI · ICAPS · NEmo@NeurIPS · ANNPR
 
 ### 2025
 
