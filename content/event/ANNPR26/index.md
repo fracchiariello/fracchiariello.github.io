@@ -1,7 +1,7 @@
 ---
 # Documentation: https://hugoblox.com/docs/managing-content/
 
-title: "Formal Explanations: From Classification to Ranking (ANNPR 2026)"
+title: "Formal Explanations: From Classification to Ranking (ANNPR)"
 event: ANNPR 2026 (Invited talk)
 event_url:
 location: Milan, Italy
